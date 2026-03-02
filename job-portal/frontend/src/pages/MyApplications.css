@@ -1,0 +1,67 @@
+.my-apps-page { padding-bottom: 60px; }
+
+.apps-list { display: flex; flex-direction: column; gap: 12px; }
+
+.app-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  transition: border-color 0.2s;
+}
+
+.app-card:hover { border-color: var(--accent); }
+
+.app-card-left { display: flex; gap: 16px; align-items: center; flex: 1; min-width: 0; }
+
+.app-company-logo {
+  width: 48px; height: 48px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 1.1rem;
+  color: white;
+  flex-shrink: 0;
+}
+
+.app-info { flex: 1; min-width: 0; }
+
+.app-title {
+  font-weight: 700;
+  font-size: 1rem;
+  display: block;
+  margin-bottom: 3px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.app-title:hover { color: var(--accent); }
+
+.app-company { color: var(--text2); font-size: 0.875rem; margin-bottom: 8px; }
+
+.app-meta {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+  font-size: 0.82rem;
+  color: var(--text2);
+}
+
+.app-card-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 640px) {
+  .app-card { flex-direction: column; align-items: flex-start; }
+  .app-card-right { flex-direction: row; align-items: center; }
+}

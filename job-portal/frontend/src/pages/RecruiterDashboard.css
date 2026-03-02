@@ -1,0 +1,134 @@
+.recruiter-page { padding-bottom: 60px; }
+
+.recruiter-layout {
+  display: grid;
+  grid-template-columns: 1fr 440px;
+  gap: 20px;
+  align-items: start;
+}
+
+.jobs-panel { display: flex; flex-direction: column; gap: 12px; }
+
+.recruiter-job-card {
+  transition: all 0.2s;
+  cursor: pointer;
+}
+
+.recruiter-job-card.selected {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent), var(--shadow-accent);
+}
+
+.rjc-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.rjc-title { font-size: 1rem; font-weight: 700; margin-bottom: 3px; }
+.rjc-meta { font-size: 0.82rem; color: var(--text2); }
+
+.rjc-stats {
+  display: flex;
+  gap: 16px;
+  font-size: 0.82rem;
+  color: var(--text2);
+  margin-bottom: 14px;
+}
+
+.rjc-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+
+/* Applicants Panel */
+.applicants-panel {
+  position: sticky;
+  top: 80px;
+  max-height: calc(100vh - 120px);
+  overflow-y: auto;
+}
+
+.ap-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.ap-header h2 { font-size: 1.05rem; }
+
+.modal-close {
+  background: none; border: none; color: var(--text2); cursor: pointer;
+  padding: 4px 8px; border-radius: 6px; font-size: 1rem; transition: all 0.2s;
+}
+.modal-close:hover { background: var(--surface2); }
+
+.applicants-list { display: flex; flex-direction: column; gap: 16px; }
+
+.applicant-card {
+  display: grid;
+  grid-template-columns: 40px 1fr;
+  gap: 12px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.applicant-card:last-child { border-bottom: none; }
+
+.applicant-avatar {
+  width: 40px; height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  color: white;
+  font-size: 0.95rem;
+}
+
+.applicant-info h4 { font-size: 0.95rem; font-weight: 600; margin-bottom: 2px; }
+
+.applicant-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 6px;
+  margin-bottom: 6px;
+}
+
+.skill-chip {
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  padding: 2px 8px;
+  border-radius: 100px;
+  font-size: 0.72rem;
+  color: var(--text2);
+}
+
+.cover-letter-preview {
+  font-style: italic;
+  font-size: 0.8rem !important;
+  line-height: 1.5;
+}
+
+.applicant-actions {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.status-select {
+  padding: 4px 8px !important;
+  font-size: 0.8rem !important;
+  border-radius: 8px !important;
+}
+
+@media (max-width: 900px) {
+  .recruiter-layout { grid-template-columns: 1fr; }
+  .applicants-panel { position: static; max-height: none; }
+}

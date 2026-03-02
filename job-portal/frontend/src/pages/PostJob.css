@@ -1,0 +1,45 @@
+.post-job-page { padding-bottom: 60px; }
+
+.post-job-form { display: flex; flex-direction: column; gap: 20px; }
+
+.form-section { }
+
+.form-section-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.list-input-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+  align-items: center;
+}
+
+.list-input-row .form-input { flex: 1; }
+
+.remove-btn {
+  background: rgba(255,101,132,0.1);
+  border: 1px solid rgba(255,101,132,0.2);
+  color: var(--error);
+  width: 32px; height: 32px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.2s;
+  font-size: 0.8rem;
+}
+
+.remove-btn:hover { background: rgba(255,101,132,0.2); }
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}

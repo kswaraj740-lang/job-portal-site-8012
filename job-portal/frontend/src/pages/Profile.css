@@ -1,0 +1,77 @@
+.profile-page { padding-bottom: 60px; }
+
+.profile-layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.profile-sidebar { display: flex; flex-direction: column; gap: 16px; position: sticky; top: 80px; }
+
+.profile-card { text-align: center; display: flex; flex-direction: column; align-items: center; gap: 8px; }
+
+.profile-avatar {
+  width: 72px; height: 72px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 1.6rem;
+  color: white;
+  margin-bottom: 4px;
+}
+
+.profile-name { font-size: 1.1rem; font-weight: 700; }
+.profile-email { font-size: 0.85rem; color: var(--text2); }
+
+.resume-card h3 { font-size: 0.9rem; font-weight: 600; margin-bottom: 12px; }
+
+.resume-current {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 10px 12px;
+  font-size: 0.85rem;
+  margin-bottom: 12px;
+}
+
+.resume-upload {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.resume-upload input[type="file"] {
+  font-size: 0.82rem;
+  color: var(--text2);
+  background: var(--surface2);
+  border: 1px dashed var(--border);
+  border-radius: var(--radius);
+  padding: 10px;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.resume-upload input[type="file"]:hover { border-color: var(--accent); }
+
+.profile-main .card { padding: 32px; }
+
+.form-section-title {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+@media (max-width: 768px) {
+  .profile-layout { grid-template-columns: 1fr; }
+  .profile-sidebar { position: static; }
+}
